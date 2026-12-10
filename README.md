@@ -26,7 +26,8 @@ Analysis of the APPL-CORE pennycress experiment (experiment 67): 360 pots, 12 ge
 - **Part B, how big each plant will get:** predicts each plant's final leaf area (May 6–7) from data up to Apr 25. It adds one group of inputs at a time, compares random forest, extra trees and gradient boosting, and scores every step on plants and genotypes the model never saw.
 
 ## Data
-
+The data is not included in this repository because the files are too large. These are the experiment export files the notebooks use:
 - `plant-weights.csv`: pot weight before and after each watering
 - `rgb2-design.csv`: each plant's genotype, nickel level and replicate
 - `rgb2-features.csv`: leaf area and other measurements from the top-down photos
+
